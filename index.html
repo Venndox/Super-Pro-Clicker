@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Super Pro Clicker</title>
+
+    <style>
+        body {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Super Pro Clicker 🔥</h1>
+
+<p>clicks: <span id="licznik">0</span></p>
+<p id="level"></p>
+
+<button onclick="klik()">Click me</button>
+
+<script>
+    let clicks = 0;
+
+    function klik() {
+        clicks++;
+        document.getElementById("licznik").innerText = clicks;
+
+        if (clicks === 10) {
+            document.getElementById("level").innerText = "Level 2!";
+            document.body.style.backgroundColor = "gray";
+       }
+
+        
+        if (clicks === 50) {
+            document.getElementById("level").innerText = "Level 3!";
+            document.body.style.backgroundColor = "#e6e6e6"; // bardzo jasny szary
+            document.body.style.color = "black";
+       }
+
+        if (clicks === 100) {
+            document.getElementById("level").innerText = "Level 4!";
+            document.body.style.backgroundColor = "#8B4513"; // prawdziwy brąz
+            document.body.style.color = "white";
+       }
+
+        if (clicks === 200) {
+            document.getElementById("level").innerText = "Level 5!";
+            document.body.style.backgroundColor = "#D2B48C"; // jasno-brązowy (Tan)
+            document.body.style.color = "black";
+        }
+
+        if (clicks === 500) {
+            document.getElementById("level").innerText = "Level 6!";
+            document.body.style.backgroundColor = "white";
+            document.body.style.color = "black";
+        }
+
+        if (clicks === 1000) {
+            document.getElementById("level").innerText = "Level 7!";
+            document.body.style.backgroundColor = "#E6E6FA"; // jasno fioletowy (Lavender)
+            document.body.style.color = "black";
+        }
+
+        if (clicks === 1500) {
+            document.getElementById("level").innerText = "Level 8!";
+            document.body.style.backgroundColor = "purple"; // fioletowy
+            document.body.style.color = "white";
+        }
+
+        if (clicks === 2000) {
+            document.getElementById("level").innerText = "Level 9!";
+            document.body.style.backgroundColor = "#4B0082"; // ciemno fioletowy (Indigo)
+            document.body.style.color = "white";
+        }
+
+        if (clicks === 5000) {
+            document.getElementById("level").innerText = "Level 10!";
+            document.body.style.backgroundColor = "#87CEFA"; // błękitny (LightSkyBlue)
+            document.body.style.color = "black";
+       }
+
+        if (clicks === 10000) {
+           document.getElementById("level").innerText = "Level 11!";
+           document.body.style.backgroundColor = "blue"; // niebieskie tło
+           document.body.style.color = "white";
+       }
+
+        if (clicks === 20000) {
+          document.getElementById("level").innerText = "Level 12!";
+          document.body.style.backgroundColor = "turquoise"; // turkusowe tło
+          document.body.style.color = "black"; // kontrastowy tekst
+       }
+
+       if (clicks === 30000) {
+         document.getElementById("level").innerText = "Level 13!";
+         document.body.style.backgroundColor = "navy"; // granatowe tło
+         document.body.style.color = "white"; // kontrastowy tekst
+       }
+
+       if (clicks === 50000) {
+         document.getElementById("level").innerText = "Level 14!";
+         document.body.style.backgroundColor = "lightgreen"; // jasnozielone tło
+         document.body.style.color = "black"; // kontrastowy tekst
+       }
+
+       if (clicks === 80000) {
+         document.getElementById("level").innerText = "Level 15!";
+         document.body.style.backgroundColor = "green"; // zielone tło
+         document.body.style.color = "white"; // kontrastowy tekst
+       }
+
+       if (clicks === 100000) {
+         document.getElementById("level").innerText = "Level 16!";
+         document.body.style.backgroundColor = "green"; // zielone tło
+         document.body.style.color = "white"; // kontrastowy tekst
+       }
+
+      if (clicks === 500000) {
+        document.getElementById("level").innerText = "Level 17!";
+        document.body.style.backgroundColor = "#006400"; // ciemnozielony, ale nie najciemniejszy
+        document.body.style.color = "white"; // kontrastowy tekst
+      }
+
+      if (clicks === 1000000) {
+       document.getElementById("level").innerText = "Level 18!";
+       document.body.style.backgroundColor = "#003300"; // najciemniejszy zielony
+       document.body.style.color = "white"; // kontrastowy tekst
+     }
+
+     if (clicks === 3000000) {
+      document.getElementById("level").innerText = "Level 19!";
+      document.body.style.backgroundColor = "lightyellow"; // jasnożółte tło
+      document.body.style.color = "black"; // kontrastowy tekst
+     }
+
+     if (clicks === 5000000) {
+      document.getElementById("level").innerText = "Level 20!";
+      document.body.style.backgroundColor = "yellow"; // żółte tło
+      document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+     if (clicks === 10000000) {
+      document.getElementById("level").innerText = "Level 21!";
+      document.body.style.backgroundColor = "#CCCC00"; // ciemnożółty
+      document.body.style.color = "black"; // kontrastowy tekst
+     }
+
+    if (clicks === 50000000) {
+     document.getElementById("level").innerText = "Level 22!";
+     document.body.style.backgroundColor = "#999900"; // najciemniejszy żółty
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+    if (clicks === 100000000) {
+     document.getElementById("level").innerText = "Level 23!";
+     document.body.style.backgroundColor = "beige"; // kremowe tło
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+    if (clicks === 500000000) {
+     document.getElementById("level").innerText = "Level 24!";
+     document.body.style.backgroundColor = "lightcoral"; // jasnopomarańczowe tło
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+    if (clicks === 1000000000) {
+     document.getElementById("level").innerText = "Level 25!";
+     document.body.style.backgroundColor = "orange"; // pomarańczowe tło
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+    if (clicks === 5000000000) {
+     document.getElementById("level").innerText = "Level 26!";
+     document.body.style.backgroundColor = "#FF8C00"; // ciemnopomarańczowy
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+    if (clicks === 10000000000) {
+     document.getElementById("level").innerText = "Level 27!";
+     document.body.style.backgroundColor = "#CC6600"; // najciemniejszy pomarańczowy
+     document.body.style.color = "white"; // kontrastowy tekst
+    }
+
+    if (clicks === 100000000000) {
+     document.getElementById("level").innerText = "Level 28!";
+     document.body.style.backgroundColor = "lightcoral"; // jasnoczerwone tło
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+    if (klikniecia === 500000000000) {
+     document.getElementById("level").innerText = "Level 29!";
+     document.body.style.backgroundColor = "red"; // czerwone tło
+     document.body.style.color = "white"; // kontrastowy tekst
+    }
+
+    if (klikniecia === 1000000000000) {
+     document.getElementById("level").innerText = "Level 30!";
+     document.body.style.backgroundColor = "#8B0000"; // ciemnoczerwone tło
+     document.body.style.color = "white"; // kontrastowy tekst
+    }
+
+    if (clicks === 1000000000000000) {
+     document.getElementById("level").innerText = "Level 31!";
+     document.body.style.backgroundColor = "#FFD700"; // złote tło
+     document.body.style.color = "black"; // kontrastowy tekst
+    }
+
+
+ document.getElementById("przycisk").onclick = function() {
+    const maxKlik = 74930483073068250564n; // Używamy BigInt dla tak ogromnej liczby
+
+    if (clicks < maxKlik) {
+        clicks++;
+        document.getElementById("licznik").innerText = clicks.toString();
+    } else {
+        // Licznik zatrzymany, możesz wyświetlić komunikat
+        document.getElementById("level").innerText = "";
+    }
+
+    // Tutaj wstaw warunki leveli
+};
+
+
+      
+    }
+</script>
+
+</body>
+</html>
+
+
+
+
